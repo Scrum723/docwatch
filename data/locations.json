@@ -1,0 +1,29 @@
+{
+  "default": "rochester",
+  "locations": {
+    "rochester": {
+      "key": "rochester",
+      "name": "Rochester, NY",
+      "label": "Rochester, NY",
+      "lat": 43.26,
+      "lon": -77.69,
+      "aliases": ["roc", "rochester ny", "greece", "long pond", "greece"]
+    },
+    "fairport": {
+      "key": "fairport",
+      "name": "Fairport, NY",
+      "label": "Fairport Canal / Erie Canal docks",
+      "lat": 43.10,
+      "lon": -77.44,
+      "aliases": ["fairport ny", "fairport canal"]
+    },
+    "long_pond": {
+      "key": "long_pond",
+      "name": "Long Pond, Greece NY",
+      "label": "Greece, NY (Lake Ontario shore) docks",
+      "lat": 43.26,
+      "lon": -77.69,
+      "aliases": ["long pond greece", "greece ny", "greece"]
+    }
+  }
+}
