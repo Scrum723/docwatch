@@ -7,7 +7,13 @@
       "label": "Rochester, NY",
       "lat": 43.26,
       "lon": -77.69,
-      "aliases": ["roc", "rochester ny", "greece", "long pond", "greece"]
+      "aliases": [
+        "roc",
+        "rochester ny",
+        "greece",
+        "long pond",
+        "greece"
+      ]
     },
     "fairport": {
       "key": "fairport",
@@ -15,7 +21,10 @@
       "label": "Fairport Canal / Erie Canal docks",
       "lat": 43.10,
       "lon": -77.44,
-      "aliases": ["fairport ny", "fairport canal"]
+      "aliases": [
+        "fairport ny",
+        "fairport canal"
+      ]
     },
     "long_pond": {
       "key": "long_pond",
@@ -23,7 +32,34 @@
       "label": "Greece, NY (Lake Ontario shore) docks",
       "lat": 43.26,
       "lon": -77.69,
-      "aliases": ["long pond greece", "greece ny", "greece"]
+      "aliases": [
+        "long pond greece",
+        "greece ny",
+        "greece"
+      ]
+    },
+    "buffalo": {
+      "key": "buffalo",
+      "name": "Buffalo, NY",
+      "label": "Buffalo / Lake Erie waterfront",
+      "lat": 42.89,
+      "lon": -78.88,
+      "aliases": [
+        "buffalo ny",
+        "bflo",
+        "lake erie"
+      ]
+    },
+    "sodus": {
+      "key": "sodus",
+      "name": "Sodus Point, NY",
+      "label": "Sodus Point / Lake Ontario",
+      "lat": 43.27,
+      "lon": -76.97,
+      "aliases": [
+        "sodus",
+        "sodus bay"
+      ]
     }
   }
 }
