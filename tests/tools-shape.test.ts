@@ -23,11 +23,11 @@ describe("tool response shape + defaults", () => {
     );
   });
 
-  it("defaults location to Rochester / Long Pond area with nearest coastline", () => {
+  it("defaults location to Rochester (city level) with nearest coastline", () => {
     const loc = resolveLocation({});
-    expect(loc.lat).toBeCloseTo(43.26, 2);
-    expect(loc.lon).toBeCloseTo(-77.69, 2);
-    expect(loc.label.toLowerCase()).toMatch(/rochester|long pond|greece/);
+    expect(loc.lat).toBeCloseTo(43.16, 2);
+    expect(loc.lon).toBeCloseTo(-77.61, 2);
+    expect(loc.label.toLowerCase()).toMatch(/rochester/);
     expect(coastlineFor(loc)).toMatch(/Lake Ontario/i);
   });
 
