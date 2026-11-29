@@ -4,23 +4,20 @@
     "rochester": {
       "key": "rochester",
       "name": "Rochester, NY",
-      "label": "Rochester, NY",
-      "lat": 43.26,
-      "lon": -77.69,
+      "label": "Rochester, NY (Monroe County)",
+      "lat": 43.16,
+      "lon": -77.61,
       "nearestCoastline": "Lake Ontario shoreline (Charlotte / Braddock Bay)",
       "aliases": [
         "roc",
-        "rochester ny",
-        "greece",
-        "long pond",
-        "greece"
+        "rochester ny"
       ]
     },
     "fairport": {
       "key": "fairport",
       "name": "Fairport, NY",
-      "label": "Fairport Canal / Erie Canal",
-      "lat": 43.10,
+      "label": "Fairport, NY (Erie Canal)",
+      "lat": 43.1,
       "lon": -77.44,
       "nearestCoastline": "Lake Ontario via Irondequoit Bay / Seabreeze corridor",
       "aliases": [
@@ -30,15 +27,16 @@
     },
     "long_pond": {
       "key": "long_pond",
-      "name": "Long Pond, Greece NY",
+      "name": "Greece, NY",
       "label": "Greece, NY (Lake Ontario shore)",
-      "lat": 43.26,
+      "lat": 43.21,
       "lon": -77.69,
       "nearestCoastline": "Lake Ontario at Greece / Braddock Bay",
       "aliases": [
-        "long pond greece",
+        "greece",
         "greece ny",
-        "greece"
+        "long pond",
+        "long pond greece"
       ]
     },
     "buffalo": {
@@ -59,7 +57,7 @@
       "name": "Sodus Point, NY",
       "label": "Sodus Point / Lake Ontario",
       "lat": 43.27,
-      "lon": -76.97,
+      "lon": -76.98,
       "nearestCoastline": "Lake Ontario at Sodus Bay / Sodus Point",
       "aliases": [
         "sodus",
